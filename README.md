@@ -7,7 +7,7 @@
   <a href="https://t.me/allen0099" target="_blank">
     <img src="https://img.shields.io/static/v1?message=Telegram&logo=telegram&label=&color=2CA5E0&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="telegram logo"  />
   </a>
-  <a href="mailto:mailto:allen0099@sudo.host" target="_blank">
+  <a href="mailto:mailto:s96016641@gmail.com" target="_blank">
     <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="gmail logo"  />
   </a>
 </div>
@@ -15,8 +15,6 @@
 ###
 
 - 🔭 Currently working at the [Institute for Information Industry](https://www.iii.org.tw/en), Taiwan, as a backend / DevOps engineer  
-- 🌱 Learning **Go**  
-- 🚑 Interested in Emergency Medical Services (EMS)  
 - 🌏 Contributing Traditional Chinese translations to [Keycloak](https://github.com/keycloak/keycloak)
 
 ###
