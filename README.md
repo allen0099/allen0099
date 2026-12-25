@@ -107,10 +107,10 @@
 <h2 align="left">✒️ Recent activity</h2>
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#720](https://github.com/allen0099/FastAPI-CacheX/pull/720) in [allen0099/FastAPI-CacheX](https://github.com/allen0099/FastAPI-CacheX)
-2. 🔒 Closed issue [#666](https://github.com/allen0099/FastAPI-CacheX/issues/666) in [allen0099/FastAPI-CacheX](https://github.com/allen0099/FastAPI-CacheX)
-3. 🔒 Closed issue [#682](https://github.com/allen0099/FastAPI-CacheX/issues/682) in [allen0099/FastAPI-CacheX](https://github.com/allen0099/FastAPI-CacheX)
-4. ℹ️ Labeled PR [#720](https://github.com/allen0099/FastAPI-CacheX/pull/720) in [allen0099/FastAPI-CacheX](https://github.com/allen0099/FastAPI-CacheX)
+1. 💪 Opened PR [#731](https://github.com/allen0099/FastAPI-CacheX/pull/731) in [allen0099/FastAPI-CacheX](https://github.com/allen0099/FastAPI-CacheX)
+2. ❗ Opened issue [#730](https://github.com/allen0099/FastAPI-CacheX/issues/730) in [allen0099/FastAPI-CacheX](https://github.com/allen0099/FastAPI-CacheX)
+3. ℹ️ Labeled issue [#730](https://github.com/allen0099/FastAPI-CacheX/issues/730) in [allen0099/FastAPI-CacheX](https://github.com/allen0099/FastAPI-CacheX)
+4. ℹ️ Labeled issue [#730](https://github.com/allen0099/FastAPI-CacheX/issues/730) in [allen0099/FastAPI-CacheX](https://github.com/allen0099/FastAPI-CacheX)
 <!--END_SECTION:activity-->
 
 ###
