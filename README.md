@@ -107,10 +107,10 @@
 <h2 align="left">✒️ Recent activity</h2>
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#731](https://github.com/allen0099/FastAPI-CacheX/pull/731) in [allen0099/FastAPI-CacheX](https://github.com/allen0099/FastAPI-CacheX)
-2. ❗ Opened issue [#730](https://github.com/allen0099/FastAPI-CacheX/issues/730) in [allen0099/FastAPI-CacheX](https://github.com/allen0099/FastAPI-CacheX)
-3. ℹ️ Labeled issue [#730](https://github.com/allen0099/FastAPI-CacheX/issues/730) in [allen0099/FastAPI-CacheX](https://github.com/allen0099/FastAPI-CacheX)
-4. ℹ️ Labeled issue [#730](https://github.com/allen0099/FastAPI-CacheX/issues/730) in [allen0099/FastAPI-CacheX](https://github.com/allen0099/FastAPI-CacheX)
+1. 🎉 Merged PR [#1](https://github.com/iiidevops-v3-templates/fastapi-template/pull/1) in [iiidevops-v3-templates/fastapi-template](https://github.com/iiidevops-v3-templates/fastapi-template)
+2. 💪 Opened PR [#1](https://github.com/iiidevops-v3-templates/fastapi-template/pull/1) in [iiidevops-v3-templates/fastapi-template](https://github.com/iiidevops-v3-templates/fastapi-template)
+3. 💪 Opened PR [#276](https://github.com/allen0099/utaipei-course-web/pull/276) in [allen0099/utaipei-course-web](https://github.com/allen0099/utaipei-course-web)
+4. 💪 Opened PR [#225](https://github.com/allen0099/utaipei-course-crawler/pull/225) in [allen0099/utaipei-course-crawler](https://github.com/allen0099/utaipei-course-crawler)
 <!--END_SECTION:activity-->
 
 ###
