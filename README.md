@@ -107,10 +107,10 @@
 <h2 align="left">✒️ Recent activity</h2>
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#170](https://github.com/allen0099/utaipei-course-crawler/pull/170#issuecomment-8085721031) in [allen0099/utaipei-course-crawler](https://github.com/allen0099/utaipei-course-crawler)
-2. 🗣 Commented on [#207](https://github.com/allen0099/utaipei-course-web/pull/207#issuecomment-8085721070) in [allen0099/utaipei-course-web](https://github.com/allen0099/utaipei-course-web)
-3. ❌ Closed PR [#207](https://github.com/allen0099/utaipei-course-web/pull/207) in [allen0099/utaipei-course-web](https://github.com/allen0099/utaipei-course-web)
-4. ❌ Closed PR [#170](https://github.com/allen0099/utaipei-course-crawler/pull/170) in [allen0099/utaipei-course-crawler](https://github.com/allen0099/utaipei-course-crawler)
+1. 🎉 Merged PR [#3](https://github.com/iiidevops-v3-templates/shared-ci-configs/pull/3) in [iiidevops-v3-templates/shared-ci-configs](https://github.com/iiidevops-v3-templates/shared-ci-configs)
+2. 💪 Opened PR [#3](https://github.com/iiidevops-v3-templates/shared-ci-configs/pull/3) in [iiidevops-v3-templates/shared-ci-configs](https://github.com/iiidevops-v3-templates/shared-ci-configs)
+3. 🎉 Merged PR [#2](https://github.com/iiidevops-v3-templates/shared-ci-configs/pull/2) in [iiidevops-v3-templates/shared-ci-configs](https://github.com/iiidevops-v3-templates/shared-ci-configs)
+4. 💪 Opened PR [#2](https://github.com/iiidevops-v3-templates/shared-ci-configs/pull/2) in [iiidevops-v3-templates/shared-ci-configs](https://github.com/iiidevops-v3-templates/shared-ci-configs)
 <!--END_SECTION:activity-->
 
 ###
