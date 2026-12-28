@@ -107,10 +107,10 @@
 <h2 align="left">✒️ Recent activity</h2>
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#3](https://github.com/iiidevops-v3-templates/shared-ci-configs/pull/3) in [iiidevops-v3-templates/shared-ci-configs](https://github.com/iiidevops-v3-templates/shared-ci-configs)
-2. 💪 Opened PR [#3](https://github.com/iiidevops-v3-templates/shared-ci-configs/pull/3) in [iiidevops-v3-templates/shared-ci-configs](https://github.com/iiidevops-v3-templates/shared-ci-configs)
-3. 🎉 Merged PR [#2](https://github.com/iiidevops-v3-templates/shared-ci-configs/pull/2) in [iiidevops-v3-templates/shared-ci-configs](https://github.com/iiidevops-v3-templates/shared-ci-configs)
-4. 💪 Opened PR [#2](https://github.com/iiidevops-v3-templates/shared-ci-configs/pull/2) in [iiidevops-v3-templates/shared-ci-configs](https://github.com/iiidevops-v3-templates/shared-ci-configs)
+1. 🎉 Merged PR [#1](https://github.com/iiidevops-v3-templates/plugin-template/pull/1) in [iiidevops-v3-templates/plugin-template](https://github.com/iiidevops-v3-templates/plugin-template)
+2. 💪 Opened PR [#1](https://github.com/iiidevops-v3-templates/plugin-template/pull/1) in [iiidevops-v3-templates/plugin-template](https://github.com/iiidevops-v3-templates/plugin-template)
+3. 🎉 Merged PR [#28](https://github.com/allen0099/blacklist/pull/28) in [allen0099/blacklist](https://github.com/allen0099/blacklist)
+4. 💪 Opened PR [#28](https://github.com/allen0099/blacklist/pull/28) in [allen0099/blacklist](https://github.com/allen0099/blacklist)
 <!--END_SECTION:activity-->
 
 ###
