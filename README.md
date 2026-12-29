@@ -107,10 +107,10 @@
 <h2 align="left">✒️ Recent activity</h2>
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#1](https://github.com/iiidevops-v3-templates/nodejs-template/pull/1) in [iiidevops-v3-templates/nodejs-template](https://github.com/iiidevops-v3-templates/nodejs-template)
-2. 🎉 Merged PR [#1](https://github.com/iiidevops-v3-templates/aspnetcore-template/pull/1) in [iiidevops-v3-templates/aspnetcore-template](https://github.com/iiidevops-v3-templates/aspnetcore-template)
-3. 🎉 Merged PR [#1](https://github.com/iiidevops-v3-templates/vue-template/pull/1) in [iiidevops-v3-templates/vue-template](https://github.com/iiidevops-v3-templates/vue-template)
-4. 🎉 Merged PR [#2](https://github.com/iiidevops-v3-templates/fastapi-template/pull/2) in [iiidevops-v3-templates/fastapi-template](https://github.com/iiidevops-v3-templates/fastapi-template)
+1. 🎉 Merged PR [#2](https://github.com/iiidevops-v3-templates/plugin-template/pull/2) in [iiidevops-v3-templates/plugin-template](https://github.com/iiidevops-v3-templates/plugin-template)
+2. 💪 Opened PR [#2](https://github.com/iiidevops-v3-templates/plugin-template/pull/2) in [iiidevops-v3-templates/plugin-template](https://github.com/iiidevops-v3-templates/plugin-template)
+3. 🎉 Merged PR [#1](https://github.com/iiidevops-v3-templates/nodejs-template/pull/1) in [iiidevops-v3-templates/nodejs-template](https://github.com/iiidevops-v3-templates/nodejs-template)
+4. 🎉 Merged PR [#1](https://github.com/iiidevops-v3-templates/aspnetcore-template/pull/1) in [iiidevops-v3-templates/aspnetcore-template](https://github.com/iiidevops-v3-templates/aspnetcore-template)
 <!--END_SECTION:activity-->
 
 ###
